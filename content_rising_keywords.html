@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <title>급상승 키워드 콘텐츠</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    .card {
+      width: 700px;
+      background: #f4f4f4;
+      border-radius: 20px;
+      padding: 20px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-wrap {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      background: rgba(0,0,0,0.05);
+      border: 1px solid rgba(0,0,0,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .title-text {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .label {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; font-weight: 600;
+      color: rgba(0,0,0,0.40);
+      letter-spacing: 0.2px;
+    }
+    .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: #FF4F7B;
+      flex-shrink: 0;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .main-title {
+      font-size: 22px; font-weight: 800;
+      color: rgba(0,0,0,0.85);
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+    }
+
+    .keywords-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .kw-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: fit-content;
+      background: rgba(255,79,123,0.08);
+      border: 1px solid rgba(255,79,123,0.25);
+      border-radius: 50px;
+      padding: 8px 16px;
+      font-size: 15px; font-weight: 700;
+      color: #FF4F7B;
+      letter-spacing: -0.3px;
+      cursor: default;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .kw-tag:hover {
+      background: rgba(255,79,123,0.15);
+      border-color: rgba(255,79,123,0.40);
+      color: #FF4F7B;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title-wrap">
+        <div class="icon-wrap">🔥</div>
+        <div class="title-text">
+          <span class="label"><span class="dot"></span>Rising Keyword</span>
+          <span class="main-title">2026년 6월 1주차 급상승 키워드</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="keywords-wrap">
+      <span class="kw-tag">염주</span>
+      <span class="kw-tag">문어괄사</span>
+      <span class="kw-tag">괄사</span>
+      <span class="kw-tag">여성여름청바지</span>
+      <span class="kw-tag">빵지순례</span>
+      <span class="kw-tag">바디스크럽</span>
+    </div>
+  </div>
+</body>
+</html>
